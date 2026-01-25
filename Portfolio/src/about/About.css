@@ -1,0 +1,16 @@
+.about-box{
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.about-box h1{
+    font-weight: bold;
+
+}
+.about-box p{
+    color: aliceblue;
+    padding: 10px;
+}

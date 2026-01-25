@@ -35,6 +35,8 @@
   background-color: rgb(53, 15, 88);
   height: 60px;
   justify-content: center;
+  position: sticky;
+  top: 0;
 }
 
 .nav ul {
