@@ -4,6 +4,7 @@ import Profile from "./profile/Profile";
 import About from "./about/About";
 import SkillSection from "./skills/SkillSection";
 import Projects from "./projects/Projects";
+import Contacts from "./contact/Contacts";
 function App() {
   return (
     <div>
@@ -12,6 +13,7 @@ function App() {
       <About />
       <SkillSection />
       <Projects />
+      <Contacts />
     </div>
   );
 }

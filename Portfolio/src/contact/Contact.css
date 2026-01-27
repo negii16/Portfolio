@@ -1,0 +1,31 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+}
+
+.contact h1 {
+  font-weight: bold;
+  margin: 10px;
+  padding-bottom: 20px;
+}
+
+.con-item {
+  display: flex;
+  flex-direction: row;
+}
+
+.con-item a {
+  text-decoration: none;
+  margin-left: 10px;
+  color: black;
+  font-size: large;
+  transition: color 0.2s ease;
+    line-height: 15px;
+}
+
+.con-item a:hover{
+    color: darkorange;
+}
+
